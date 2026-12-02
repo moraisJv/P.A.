@@ -14,7 +14,6 @@ inicio
    fimse
    valorParcela <- totalPagar / qtdParcelas
    saldoDevedor <- totalPagar
-
    escreval("")
    escreval("=== DETALHES DO FINANCIAMENTO ===")
    escreval("Valor total a pagar: R$ ", totalPagar:0:2)
