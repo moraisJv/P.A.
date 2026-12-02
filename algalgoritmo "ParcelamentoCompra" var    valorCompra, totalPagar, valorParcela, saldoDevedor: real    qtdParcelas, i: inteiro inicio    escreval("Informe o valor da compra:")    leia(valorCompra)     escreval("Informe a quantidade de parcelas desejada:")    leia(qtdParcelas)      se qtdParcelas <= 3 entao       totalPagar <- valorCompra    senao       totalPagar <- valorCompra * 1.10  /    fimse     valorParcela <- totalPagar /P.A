@@ -1,0 +1,39 @@
+algalgoritmo "ParcelamentoCompra"
+var
+   valorCompra, totalPagar, valorParcela, saldoDevedor: real
+   qtdParcelas, i: inteiro
+inicio
+   escreval("Informe o valor da compra:")
+   leia(valorCompra)
+
+   escreval("Informe a quantidade de parcelas desejada:")
+   leia(qtdParcelas)
+
+
+   se qtdParcelas <= 3 entao
+      totalPagar <- valorCompra
+   senao
+      totalPagar <- valorCompra * 1.10  /
+   fimse
+
+   valorParcela <- totalPagar / qtdParcelas
+   saldoDevedor <- totalPagar
+
+   escreval("")
+   escreval("=== DETALHES DO FINANCIAMENTO ===")
+   escreval("Valor total a pagar: R$ ", totalPagar:0:2)
+   escreval("Valor de cada parcela: R$ ", valorParcela:0:2)
+   escreval("")
+   escreval("--- Acompanhamento das Parcelas ---")
+
+   para i de 1 ate qtdParcelas faca
+      saldoDevedor <- saldoDevedor - valorParcela
+
+
+      se saldoDevedor < 0 entao
+         saldoDevedor <- 0
+      fimse
+
+      escreval("Parcela ", i, " | Valor: R$ ", valorParcela:0:2, " | Saldo devedor: R$ ", saldoDevedor:0:2)
+   fimpara
+fimalgoritmo
