@@ -8,8 +8,6 @@ inicio
 
    escreval("Informe a quantidade de parcelas desejada:")
    leia(qtdParcelas)
-
-
    se qtdParcelas <= 3 entao
       totalPagar <- valorCompra
    senao
