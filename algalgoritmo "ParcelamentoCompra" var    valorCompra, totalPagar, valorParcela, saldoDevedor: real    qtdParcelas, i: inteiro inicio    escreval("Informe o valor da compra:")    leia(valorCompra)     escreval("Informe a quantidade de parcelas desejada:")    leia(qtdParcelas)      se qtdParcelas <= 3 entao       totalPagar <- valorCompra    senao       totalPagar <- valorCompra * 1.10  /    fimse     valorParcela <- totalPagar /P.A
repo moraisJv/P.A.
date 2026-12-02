@@ -12,7 +12,6 @@ inicio
    senao
       totalPagar <- valorCompra * 1.10  /
    fimse
-
    valorParcela <- totalPagar / qtdParcelas
    saldoDevedor <- totalPagar
 
